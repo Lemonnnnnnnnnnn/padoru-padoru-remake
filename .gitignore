@@ -1,0 +1,9 @@
+# Huge raw frames & temporary intermediate encodes
+*.raw
+*_v.mp4
+*_a.m4a
+*.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
